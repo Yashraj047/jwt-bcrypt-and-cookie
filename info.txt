@@ -1,0 +1,11 @@
+Create user Account
+      Mongoose
+      schema
+      model
+      usercreate => pass => hash
+      jwt token => cookie
+
+    login => token => decrypt => email
+
+All done XD :)....
+
